@@ -68,7 +68,8 @@ public class Usuario {
                     return u;
                 }
             }
-            System.out.println("Acceso negado, ");
+            System.out.println("Acceso denegado. ");
             return null;
         }
+
 }
